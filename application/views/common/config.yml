@@ -1,0 +1,36 @@
+has_layout: true
+
+layout:
+  default
+
+default:
+  title: Institute of Reproductive Medicine | IVF, IUI, General Infertility Treatment
+
+  metas:
+    https:
+      content-type: text/html; charset=utf-8
+      content-language: en-US
+
+    name:
+      keywords: IVF, IUI, General Infertility Treatment
+      description: Institute of Reproductive Medicine | IVF, IUI, General Infertility Treatment, Male Infertility, Ovulation Induction, ICSI. I - Infertility R - Redressal M - Mechanism
+      robots: index, follow
+
+  css:
+    site:
+      - tailwind.min
+      - fontawesome-all
+      - swiper
+      - magnific-popup
+      - styles
+      - custom
+
+  js:
+    cdn: 
+    
+    site:
+      - jquery.min
+      - jquery.easing.min
+      - swiper.min
+      - jquery.magnific-popup
+      

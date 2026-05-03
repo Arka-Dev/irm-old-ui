@@ -1,0 +1,37 @@
+.btn-solid-lg.btn-white {
+    color: #2d3034;
+    border-color: #2d3034;
+    background-color: aliceblue;
+}
+.bg-couple-appointment {
+    background-image: url('/assets/images/prega-women.jpg');
+    background-position: right;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.tukiDhappa{
+    animation: inherit;
+}
+.tukiDhappa:hover, .tukiDhappa:focus{
+    animation: pulse;
+}
+.bg-complaint{
+    background-image: url('/assets/images/complaint.jpg');
+    background-position: right;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+@media (max-width: 620px) {
+    .header-logo {
+        display: block;
+    }
+    .header-logo > img {
+        position: relative;
+        left: 40%;
+    }
+    .header-logo > h4 {
+        display: block;
+        font-size: 1rem;
+    }
+}
